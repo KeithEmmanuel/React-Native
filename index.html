@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal App</title>
+    <link rel="stylesheet" href="native.css">
+</head>
+<body>
+    <div class="safe-area-view">
+        <div id="modal" class="modal hidden">
+            <div class="modal-overlay">
+                <div class="modal-view">
+                    <p class="modal-text">WOW ANG GALING!</p>
+                    <button class="button button-close" onclick="toggleModal()">Siya HIDE mo na</button>
+                </div>
+            </div>
+        </div>
+
+        <button class="button button-open" onclick="toggleModal()">Patingin ng modal beh</button>
+    </div>
+
+    <script src="native.js"></script>
+</body>
+</html>
